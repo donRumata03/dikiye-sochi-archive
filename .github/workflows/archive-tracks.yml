@@ -3,6 +3,7 @@ name: Archive and publish Dikiye Sochi
 on:
   schedule:
     - cron: '22 5 * * *' # 08:22 Moscow
+    - cron: '47 10 * * *' # Second daily check: 13:47 Moscow
   workflow_dispatch:
   push:
     branches: [main]
@@ -99,9 +100,21 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - name: Deploy separate project site
         id: deploy
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        with:
+          timeout: '180000'
+      - name: Wait before retrying Pages
+        if: ${{ steps.deploy.outcome == 'failure' }}
+        run: sleep 30
+      - name: Retry Pages deployment using the same artifact
+        id: deploy_retry
+        if: ${{ steps.deploy.outcome == 'failure' }}
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        with:
+          timeout: '180000'
