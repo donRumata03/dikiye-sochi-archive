@@ -1223,6 +1223,24 @@
       "text": "🏃 Dикие трейлы в Сочи 🏃‍♀️ pinned a photo",
       "yandex_links": [],
       "event_date": ""
+    },
+    {
+      "id": 145,
+      "url": "https://t.me/dikiye_sochi/145",
+      "published_at": "2026-12-01T19:35:13+00:00",
+      "text": "Dикий трейл в Сочи № 266, 06.12.2026 Участие бесплатное Сбор в 07:45 Старт в 08:00 Локация: Волконка Место сбора и старта: 43.885004, 39.395556 https://yandex.ru/maps/-/CXswa4y7 Дистанция Fast 28 км, 1600 м+ Пейсмейкер - ? Замыкающий - Артур Христокьян Дистанция Medium 20 км, 1200 м+ Пейсмейкер - ? Замыкающий - ? Дистанция Chill 14 км, ходьба, 750 м+ Пейсмейкер - ? Замыкающий - ? Трек: скачать ‼️ ‼️ ‼️ Важная информация ‼️ ‼️ ‼️ Проход к Волконскому ущелью платный 300 р. Возьмите с собой деньги 💰 🍵 Что взять с собой на трейл: Трейловые кроссовки, питьевую воду на дистанцию, горячий чай в термосе, вкусняшки и тёплую сухую одежду, чтобы переодеться после финиша.",
+      "yandex_links": [
+        "https://disk.yandex.ru/d/msmGZTv0QtuLhA"
+      ],
+      "event_date": "06.12.2026"
+    },
+    {
+      "id": 146,
+      "url": "https://t.me/dikiye_sochi/146",
+      "published_at": "2026-12-01T19:35:22+00:00",
+      "text": "🏃 Dикие трейлы в Сочи 🏃‍♀️ pinned a photo",
+      "yandex_links": [],
+      "event_date": ""
     }
   ],
   "sources": [
@@ -1230,6 +1248,42 @@
     "https://disk.yandex.ru/d/IePMQmU0SxLt4Q"
   ],
   "tracks": [
+    {
+      "fingerprint": "34e2b05fbffd219c1acae9ec717f742759642bacf98944470610ab67996e9b2c",
+      "name": "28 км. 1600 м+ Волконка.gpx",
+      "file": "data/tracks/2026-12-01__28 км. 1600 м_ Волконка__34e2b05fbf.gpx",
+      "first_seen": "2026-12-01",
+      "downloaded_at": "2026-12-01T19:49:24.908031+00:00",
+      "size": 69508,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/28 км. 1600 м+ Волконка.gpx",
+      "md5": "0b8d112a10458b4f92a49f6328ad2d3e",
+      "sha256": "aea359fb5816665027c4d762e1645d5d62c6b2aaa71dcbf30fafb0afa79fb24d"
+    },
+    {
+      "fingerprint": "b57d65e99f6327e452e1acf47dbdbc97c40da22050ce2a697d413a54d2218061",
+      "name": "20 км. 1200 м+ Волконка.gpx",
+      "file": "data/tracks/2026-12-01__20 км. 1200 м_ Волконка__b57d65e99f.gpx",
+      "first_seen": "2026-12-01",
+      "downloaded_at": "2026-12-01T19:49:24.092311+00:00",
+      "size": 41463,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/20 км. 1200 м+ Волконка.gpx",
+      "md5": "b60ae72e5c0a6b9856dc688b1fe8a491",
+      "sha256": "47d4b7942b6f80033f8dd934d16780359114f1f74adcd5c3d272550a4211fc63"
+    },
+    {
+      "fingerprint": "9eeb318d177873f07a387fa0f22840636b3288a1149ece256cab3b3090b2fe08",
+      "name": "14 км. 750 м+ Волконка.gpx",
+      "file": "data/tracks/2026-12-01__14 км. 750 м_ Волконка__9eeb318d17.gpx",
+      "first_seen": "2026-12-01",
+      "downloaded_at": "2026-12-01T19:49:23.236256+00:00",
+      "size": 40890,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/14 км. 750 м+ Волконка.gpx",
+      "md5": "dab77c4fcd3f4d4a66883ae5f7334249",
+      "sha256": "7b735b9cadcbe05bfa3b54496f664edc3cac5bb8b5e9a7418a38c5f828211d86"
+    },
     {
       "fingerprint": "10307e4be64c8ebe787979ed07a55ec0c401d734fcb6b5e6ba5102d2e481a032",
       "name": "9 км. 400 м+ Лесное.gpx",
@@ -1348,9 +1402,9 @@
       "sha256": "21cb8938116a81e24fa9bba410d69090b408197af98ac7395970577e56e9fd25"
     }
   ],
-  "last_checked": "2026-12-01T19:20:48.577458+00:00",
+  "last_checked": "2026-12-01T19:49:25.280185+00:00",
   "last_run": {
-    "started_at": "2026-12-01T19:20:46.429118+00:00",
+    "started_at": "2026-12-01T19:49:19.333898+00:00",
     "telegram_ok": true,
     "posts_scanned": 20,
     "sources": [
@@ -1365,11 +1419,15 @@
         "files": 1
       }
     ],
-    "downloaded": [],
-    "reused": 4,
+    "downloaded": [
+      "data/tracks/2026-12-01__14 км. 750 м_ Волконка__9eeb318d17.gpx",
+      "data/tracks/2026-12-01__20 км. 1200 м_ Волконка__b57d65e99f.gpx",
+      "data/tracks/2026-12-01__28 км. 1600 м_ Волконка__34e2b05fbf.gpx"
+    ],
+    "reused": 1,
     "errors": [],
-    "finished_at": "2026-12-01T19:20:48.577458+00:00",
+    "finished_at": "2026-12-01T19:49:25.280185+00:00",
     "ok": true
   },
-  "last_success": "2026-12-01T19:20:48.577458+00:00"
+  "last_success": "2026-12-01T19:49:25.280185+00:00"
 }
