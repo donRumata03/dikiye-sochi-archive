@@ -1249,6 +1249,42 @@
   ],
   "tracks": [
     {
+      "fingerprint": "08d07b531d68e86d08652c18955a6a2b529ee1ada0cde920a7d1416770d2eb01",
+      "name": "9 км. 500 м. Белые скалы .gpx",
+      "file": "data/tracks/2026-12-08__9 км. 500 м. Белые скалы__08d07b531d.gpx",
+      "first_seen": "2026-12-08",
+      "downloaded_at": "2026-12-08T00:04:35.564929+00:00",
+      "size": 30620,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/9 км. 500 м. Белые скалы .gpx",
+      "md5": "fb8eb89b887d683680f4ca03f7a5e8de",
+      "sha256": "a2984f956b838c24c9013caa7ab9fe91b45941b0c287a2da3a0cf70856b6c0b7"
+    },
+    {
+      "fingerprint": "10d322324d2f88ee7e07d923458c7c90d02e9eaf4705089bdc4713c5c0f2d5d9",
+      "name": "18 км. 800 м+ Белые скалы.gpx",
+      "file": "data/tracks/2026-12-08__18 км. 800 м_ Белые скалы__10d322324d.gpx",
+      "first_seen": "2026-12-08",
+      "downloaded_at": "2026-12-08T00:04:34.554839+00:00",
+      "size": 47156,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/18 км. 800 м+ Белые скалы.gpx",
+      "md5": "1919eddd0ee478aa80ac40954251dff2",
+      "sha256": "95d468801cee7c2b55d9a83df4701bfd1e62a2a19260e3df59ac1d2be3cc5806"
+    },
+    {
+      "fingerprint": "45f5459b6292c1c793fc5011bbd6a912b83cb11c5822497e8774fa2cd8e3fc6b",
+      "name": "13 км. 700 м+ Белые скалы.gpx",
+      "file": "data/tracks/2026-12-08__13 км. 700 м_ Белые скалы__45f5459b62.gpx",
+      "first_seen": "2026-12-08",
+      "downloaded_at": "2026-12-08T00:04:33.355402+00:00",
+      "size": 37796,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/13 км. 700 м+ Белые скалы.gpx",
+      "md5": "bf7cd4d52f013a66f8163571dae3c558",
+      "sha256": "71817e071568cf372fa5991d29ae609537d031ebc5808c9a48cd9a23bfb6f6ca"
+    },
+    {
       "fingerprint": "34e2b05fbffd219c1acae9ec717f742759642bacf98944470610ab67996e9b2c",
       "name": "28 км. 1600 м+ Волконка.gpx",
       "file": "data/tracks/2026-12-01__28 км. 1600 м_ Волконка__34e2b05fbf.gpx",
@@ -1402,9 +1438,9 @@
       "sha256": "21cb8938116a81e24fa9bba410d69090b408197af98ac7395970577e56e9fd25"
     }
   ],
-  "last_checked": "2026-12-07T17:15:48.763799+00:00",
+  "last_checked": "2026-12-08T00:04:35.943545+00:00",
   "last_run": {
-    "started_at": "2026-12-07T17:15:46.251590+00:00",
+    "started_at": "2026-12-08T00:04:28.172628+00:00",
     "telegram_ok": true,
     "posts_scanned": 20,
     "sources": [
@@ -1419,11 +1455,15 @@
         "files": 1
       }
     ],
-    "downloaded": [],
-    "reused": 4,
+    "downloaded": [
+      "data/tracks/2026-12-08__13 км. 700 м_ Белые скалы__45f5459b62.gpx",
+      "data/tracks/2026-12-08__18 км. 800 м_ Белые скалы__10d322324d.gpx",
+      "data/tracks/2026-12-08__9 км. 500 м. Белые скалы__08d07b531d.gpx"
+    ],
+    "reused": 1,
     "errors": [],
-    "finished_at": "2026-12-07T17:15:48.763799+00:00",
+    "finished_at": "2026-12-08T00:04:35.943545+00:00",
     "ok": true
   },
-  "last_success": "2026-12-07T17:15:48.763799+00:00"
+  "last_success": "2026-12-08T00:04:35.943545+00:00"
 }
