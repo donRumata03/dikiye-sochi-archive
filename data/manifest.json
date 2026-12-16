@@ -1259,6 +1259,42 @@
       "text": "🏃 Dикие трейлы в Сочи 🏃‍♀️ pinned a photo",
       "yandex_links": [],
       "event_date": ""
+    },
+    {
+      "id": 149,
+      "url": "https://t.me/dikiye_sochi/149",
+      "published_at": "2026-12-16T06:36:10+00:00",
+      "text": "Dикий трейл в Сочи № 268, 20.12.2026 Участие бесплатное Сбор в 07:45 Старт в 08:00 Локация: Ахштырь Место сбора и старта: 43.516381, 39.997070 https://yandex.ru/maps/-/CLw8f-00 Дистанция Fast 17 км, 1100 м+ Пейсмейкер - Замыкающий - Артур Христокьян Дистанция Medium 12 км, 700 м+ Пейсмейкер - ? Замыкающий - ? Дистанция Chill 8 км, ходьба, 600 м+ Пейсмейкер - ? Замыкающий - ? Трек: скачать 🍵 Что взять с собой на трейл: Трейловые кроссовки, питьевую воду на дистанцию, горячий чай в термосе, вкусняшки и тёплую сухую одежду, чтобы переодеться после финиша.",
+      "yandex_links": [
+        "https://disk.yandex.ru/d/msmGZTv0QtuLhA"
+      ],
+      "event_date": "20.12.2026"
+    },
+    {
+      "id": 150,
+      "url": "https://t.me/dikiye_sochi/150",
+      "published_at": "2026-12-16T06:36:16+00:00",
+      "text": "🏃 Dикие трейлы в Сочи 🏃‍♀️ pinned a photo",
+      "yandex_links": [],
+      "event_date": ""
+    },
+    {
+      "id": 151,
+      "url": "https://t.me/dikiye_sochi/151",
+      "published_at": "2026-12-16T12:28:43+00:00",
+      "text": "🍊 МАНДАРИНОВЫЙ ЗАБЕГ 🎄 Всем привет, друзья! Информация по мандариновому забегу! Локация: Сириус Дата: 23.12.2026 (Среда) Точка сбора: парусная 7, парковка \"Парус\" 43.404509, 39.945835 https://yandex.ru/maps/-/CXXny4oE Время старта: 20:00 Дистанция: 11 км. Темп 5:00 - 5:30 - ? Темп 6:00 - 6:30 - Артур Христокьян Темп 7:00 - 7:30 - ? Дистанция 6,5 км., ходьба Пейсмейкер - ? Трек : скачать Бежим по Олимпийскому парку и набережной Сириуса в костюмах и новогодних шапках 🎅 и раздаём прохожим мандарины 🍊 и новогоднее настроение 🎄 ! 🎄 Присоединяйся! И не забудь захватить мандарины и новогодние костюмы. 🍊 МАНДАРИНОВЫЙ ЗАБЕГ 🍊",
+      "yandex_links": [
+        "https://disk.yandex.ru/d/msmGZTv0QtuLhA"
+      ],
+      "event_date": "23.12.2026"
+    },
+    {
+      "id": 152,
+      "url": "https://t.me/dikiye_sochi/152",
+      "published_at": "2026-12-16T12:28:55+00:00",
+      "text": "🏃 Dикие трейлы в Сочи 🏃‍♀️ pinned a photo",
+      "yandex_links": [],
+      "event_date": ""
     }
   ],
   "sources": [
@@ -1277,6 +1313,30 @@
       "source_path": "/8 км. 600 м+ Ахштырь .gpx",
       "md5": "0e4c9e181be8e87c5b500988312e9ed4",
       "sha256": "fa7bb8b6bd2b5091e6792bf5ccc9bec25e6500ffb85c74e54ff5a72e7f2d2fa9"
+    },
+    {
+      "fingerprint": "97e9d53448afae684c221cda55098fcd5af07351c5da09e1144d95022d3efad3",
+      "name": "6,5 км. Мандариновый забег.gpx",
+      "file": "data/tracks/2026-12-16__6_5 км. Мандариновый забег__97e9d53448.gpx",
+      "first_seen": "2026-12-16",
+      "downloaded_at": "2026-12-16T16:07:06.730022+00:00",
+      "size": 9903,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/6,5 км. Мандариновый забег.gpx",
+      "md5": "7e721509866d73373914352c904e7598",
+      "sha256": "59eada2352e6022011d759a9cbeb33b92feee745c767b766b9a5ada155b72601"
+    },
+    {
+      "fingerprint": "c6c693bfbfee4ab6082fdd549619bfffffe0d3d4b66d05a82ed6ed4fd7fbbd06",
+      "name": "6,5 км. Мандариновый забег.gpx",
+      "file": "data/tracks/2026-12-16__6_5 км. Мандариновый забег__c6c693bfbf.gpx",
+      "first_seen": "2026-12-16",
+      "downloaded_at": "2026-12-16T16:07:08.519626+00:00",
+      "size": 9903,
+      "source": "https://disk.yandex.ru/d/IePMQmU0SxLt4Q",
+      "source_path": "/6,5 км. Мандариновый забег.gpx",
+      "md5": "7e721509866d73373914352c904e7598",
+      "sha256": "59eada2352e6022011d759a9cbeb33b92feee745c767b766b9a5ada155b72601"
     },
     {
       "fingerprint": "2fdb3b5b727ce5cd21b23dda3e5b9894b3171c015a1b84bb5b3aad11014f7516",
@@ -1301,6 +1361,30 @@
       "source_path": "/12 км. 700 м+ Ахштырь .gpx",
       "md5": "f99d39bfecda5278320bc155d2ff402d",
       "sha256": "0ca555ef3f1d1235a36607c5c9d06a9a2b2d57f7c3b6c9d25e34c97d8952ad63"
+    },
+    {
+      "fingerprint": "215103e1ba471792bc146e46fe875363c5ba35dfe749daf9bdf53e18f9a5d8a0",
+      "name": "11 км. Мандариновый забег.gpx",
+      "file": "data/tracks/2026-12-16__11 км. Мандариновый забег__215103e1ba.gpx",
+      "first_seen": "2026-12-16",
+      "downloaded_at": "2026-12-16T16:07:05.964355+00:00",
+      "size": 10612,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/11 км. Мандариновый забег.gpx",
+      "md5": "9f0d56081e37792e033c83efad99b8a0",
+      "sha256": "a956dddef5c1c11a8213ab0339280e1b5af1b45eae3b50b77a28d9bbf740c4e7"
+    },
+    {
+      "fingerprint": "6932ec5ece1153195c0e25246f73ba41b1b61ce06e9f425a1f9b69c85ab41545",
+      "name": "11 км. Мандариновый забег.gpx",
+      "file": "data/tracks/2026-12-16__11 км. Мандариновый забег__6932ec5ece.gpx",
+      "first_seen": "2026-12-16",
+      "downloaded_at": "2026-12-16T16:07:07.858084+00:00",
+      "size": 10612,
+      "source": "https://disk.yandex.ru/d/IePMQmU0SxLt4Q",
+      "source_path": "/11 км. Мандариновый забег.gpx",
+      "md5": "9f0d56081e37792e033c83efad99b8a0",
+      "sha256": "a956dddef5c1c11a8213ab0339280e1b5af1b45eae3b50b77a28d9bbf740c4e7"
     },
     {
       "fingerprint": "08d07b531d68e86d08652c18955a6a2b529ee1ada0cde920a7d1416770d2eb01",
@@ -1492,28 +1576,33 @@
       "sha256": "21cb8938116a81e24fa9bba410d69090b408197af98ac7395970577e56e9fd25"
     }
   ],
-  "last_checked": "2026-12-16T04:52:47.756650+00:00",
+  "last_checked": "2026-12-16T16:07:08.519678+00:00",
   "last_run": {
-    "started_at": "2026-12-16T04:52:45.303451+00:00",
+    "started_at": "2026-12-16T16:06:59.844278+00:00",
     "telegram_ok": true,
     "posts_scanned": 20,
     "sources": [
       {
         "url": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
         "ok": true,
-        "files": 3
+        "files": 5
       },
       {
         "url": "https://disk.yandex.ru/d/IePMQmU0SxLt4Q",
         "ok": true,
-        "files": 1
+        "files": 2
       }
     ],
-    "downloaded": [],
-    "reused": 4,
+    "downloaded": [
+      "data/tracks/2026-12-16__11 км. Мандариновый забег__215103e1ba.gpx",
+      "data/tracks/2026-12-16__6_5 км. Мандариновый забег__97e9d53448.gpx",
+      "data/tracks/2026-12-16__11 км. Мандариновый забег__6932ec5ece.gpx",
+      "data/tracks/2026-12-16__6_5 км. Мандариновый забег__c6c693bfbf.gpx"
+    ],
+    "reused": 3,
     "errors": [],
-    "finished_at": "2026-12-16T04:52:47.756650+00:00",
+    "finished_at": "2026-12-16T16:07:08.519678+00:00",
     "ok": true
   },
-  "last_success": "2026-12-16T04:52:47.756650+00:00"
+  "last_success": "2026-12-16T16:07:08.519678+00:00"
 }
