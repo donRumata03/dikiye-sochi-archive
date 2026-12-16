@@ -1267,6 +1267,42 @@
   ],
   "tracks": [
     {
+      "fingerprint": "a06ba7cc7f11bb9d5a23ee5e078d37ce3a00cebc0a12dd7252b98a34e6918c4a",
+      "name": "8 км. 600 м+ Ахштырь .gpx",
+      "file": "data/tracks/2026-12-16__8 км. 600 м_ Ахштырь__a06ba7cc7f.gpx",
+      "first_seen": "2026-12-16",
+      "downloaded_at": "2026-12-16T01:22:34.968656+00:00",
+      "size": 23533,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/8 км. 600 м+ Ахштырь .gpx",
+      "md5": "0e4c9e181be8e87c5b500988312e9ed4",
+      "sha256": "fa7bb8b6bd2b5091e6792bf5ccc9bec25e6500ffb85c74e54ff5a72e7f2d2fa9"
+    },
+    {
+      "fingerprint": "2fdb3b5b727ce5cd21b23dda3e5b9894b3171c015a1b84bb5b3aad11014f7516",
+      "name": "17 км. 1100 м+ Ахштырь .gpx",
+      "file": "data/tracks/2026-12-16__17 км. 1100 м_ Ахштырь__2fdb3b5b72.gpx",
+      "first_seen": "2026-12-16",
+      "downloaded_at": "2026-12-16T01:22:33.721902+00:00",
+      "size": 42148,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/17 км. 1100 м+ Ахштырь .gpx",
+      "md5": "ae454fbed9caff775fbca5e1b185d305",
+      "sha256": "e0bd1d3e0bdf1cdb78bbb2ce4af489a44e5c4d554c66db2cc88d131856267cfe"
+    },
+    {
+      "fingerprint": "1239f40a7a4e958d3ef252eb9e1775af0d7dac396083a15b0c6828b143073ed0",
+      "name": "12 км. 700 м+ Ахштырь .gpx",
+      "file": "data/tracks/2026-12-16__12 км. 700 м_ Ахштырь__1239f40a7a.gpx",
+      "first_seen": "2026-12-16",
+      "downloaded_at": "2026-12-16T01:22:32.203650+00:00",
+      "size": 32582,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/12 км. 700 м+ Ахштырь .gpx",
+      "md5": "f99d39bfecda5278320bc155d2ff402d",
+      "sha256": "0ca555ef3f1d1235a36607c5c9d06a9a2b2d57f7c3b6c9d25e34c97d8952ad63"
+    },
+    {
       "fingerprint": "08d07b531d68e86d08652c18955a6a2b529ee1ada0cde920a7d1416770d2eb01",
       "name": "9 км. 500 м. Белые скалы .gpx",
       "file": "data/tracks/2026-12-08__9 км. 500 м. Белые скалы__08d07b531d.gpx",
@@ -1456,9 +1492,9 @@
       "sha256": "21cb8938116a81e24fa9bba410d69090b408197af98ac7395970577e56e9fd25"
     }
   ],
-  "last_checked": "2026-12-15T08:00:07.433911+00:00",
+  "last_checked": "2026-12-16T01:22:35.367155+00:00",
   "last_run": {
-    "started_at": "2026-12-15T08:00:05.188393+00:00",
+    "started_at": "2026-12-16T01:22:26.421564+00:00",
     "telegram_ok": true,
     "posts_scanned": 20,
     "sources": [
@@ -1473,11 +1509,15 @@
         "files": 1
       }
     ],
-    "downloaded": [],
-    "reused": 4,
+    "downloaded": [
+      "data/tracks/2026-12-16__12 км. 700 м_ Ахштырь__1239f40a7a.gpx",
+      "data/tracks/2026-12-16__17 км. 1100 м_ Ахштырь__2fdb3b5b72.gpx",
+      "data/tracks/2026-12-16__8 км. 600 м_ Ахштырь__a06ba7cc7f.gpx"
+    ],
+    "reused": 1,
     "errors": [],
-    "finished_at": "2026-12-15T08:00:07.433911+00:00",
+    "finished_at": "2026-12-16T01:22:35.367155+00:00",
     "ok": true
   },
-  "last_success": "2026-12-15T08:00:07.433911+00:00"
+  "last_success": "2026-12-16T01:22:35.367155+00:00"
 }
