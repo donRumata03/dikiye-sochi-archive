@@ -1303,6 +1303,24 @@
       "text": "➡️ Кто сегодня бежал Dикий трейл в Питере, Сочи, Пскове, Москве, Саратове, Сербии и Геленджике, не забудьте отметиться в боте @dikiye_trails_bot Фотографии с трейла можно отправить или найти в группе https://t.me/+-GC2ine98180NWRi ♥️ Если тебе нравится то, что мы создаём, ты можешь поддержать нашу работу : - 🪙 донатом ‌- перевести донат на карту по номеру телефона  ‌89992001159 (Сбер) - оформить подписку на бусти",
       "yandex_links": [],
       "event_date": ""
+    },
+    {
+      "id": 154,
+      "url": "https://t.me/dikiye_sochi/154",
+      "published_at": "2026-12-21T18:45:12+00:00",
+      "text": "Dикий трейл в Сочи № 269, 27.12.2026 Участие бесплатное Сбор в 07:45 Старт в 08:00 Локация: Ахун Место сбора и старта: 43.544451, 39.839581 https://yandex.ru/maps/-/CLHAjCIt Дистанция Fast 19 км, 1100 м+ Пейсмейкер - ? Замыкающий - Артур Христокьян Дистанция Medium 14 км, 950 м+ Пейсмейкер - ? Замыкающий - ? Дистанция Chill 11 км, ходьба, 850 м+ Пейсмейкер - ? Замыкающий - ? Трек: скачать 🍵 Что взять с собой на трейл: Трейловые кроссовки, питьевую воду на дистанцию, горячий чай в термосе, вкусняшки и тёплую сухую одежду, чтобы переодеться после финиша.",
+      "yandex_links": [
+        "https://disk.yandex.ru/d/msmGZTv0QtuLhA"
+      ],
+      "event_date": "27.12.2026"
+    },
+    {
+      "id": 155,
+      "url": "https://t.me/dikiye_sochi/155",
+      "published_at": "2026-12-21T18:45:25+00:00",
+      "text": "🏃 Dикие трейлы в Сочи 🏃‍♀️ pinned a photo",
+      "yandex_links": [],
+      "event_date": ""
     }
   ],
   "sources": [
@@ -1310,6 +1328,42 @@
     "https://disk.yandex.ru/d/IePMQmU0SxLt4Q"
   ],
   "tracks": [
+    {
+      "fingerprint": "3200c8494ed4e085540b7ba2e539d26ca0f1894cda01dadd18ce523f4cade06a",
+      "name": "19 км. 1100 м+ Ахун.gpx",
+      "file": "data/tracks/2026-12-21__19 км. 1100 м_ Ахун__3200c8494e.gpx",
+      "first_seen": "2026-12-21",
+      "downloaded_at": "2026-12-21T19:58:14.472218+00:00",
+      "size": 50635,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/19 км. 1100 м+ Ахун.gpx",
+      "md5": "5d0f503c7bccf27c91e7442fb7f4fcea",
+      "sha256": "a4cba9579b2f55b7f6fcdb684e953959fb7beca165b27d4a12e05836c517d56c"
+    },
+    {
+      "fingerprint": "31a81987d6b1a2f2ac3b4b4d7fc2cb80561dbccbdbf25dc2b5996e1a38f2d2a9",
+      "name": "14 км. 950 м+ Ахун.gpx",
+      "file": "data/tracks/2026-12-21__14 км. 950 м_ Ахун__31a81987d6.gpx",
+      "first_seen": "2026-12-21",
+      "downloaded_at": "2026-12-21T19:58:11.893175+00:00",
+      "size": 24617,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/14 км. 950 м+ Ахун.gpx",
+      "md5": "e7f2e468beae4457abc5246ff5a35971",
+      "sha256": "c58a29d5ed6cd39d1836c8c9bba8b3a234f1ab18c1017fd00ed81b88deb84558"
+    },
+    {
+      "fingerprint": "55d3a7a6f434743122bb632b0badd0fc9b750f0991d7cf056f472f39d862f40a",
+      "name": "11 км. 850 м+ Ахун.gpx",
+      "file": "data/tracks/2026-12-21__11 км. 850 м_ Ахун__55d3a7a6f4.gpx",
+      "first_seen": "2026-12-21",
+      "downloaded_at": "2026-12-21T19:58:10.669577+00:00",
+      "size": 26831,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/11 км. 850 м+ Ахун.gpx",
+      "md5": "edb6e45ca0f623aa9c5a78b215e7c297",
+      "sha256": "29fc7bcd954fc4493d88f216c84eec2e76d1118da22df64674cd870903ce1fc4"
+    },
     {
       "fingerprint": "a06ba7cc7f11bb9d5a23ee5e078d37ce3a00cebc0a12dd7252b98a34e6918c4a",
       "name": "8 км. 600 м+ Ахштырь .gpx",
@@ -1584,9 +1638,9 @@
       "sha256": "21cb8938116a81e24fa9bba410d69090b408197af98ac7395970577e56e9fd25"
     }
   ],
-  "last_checked": "2026-12-21T13:14:05.069168+00:00",
+  "last_checked": "2026-12-21T19:58:14.778456+00:00",
   "last_run": {
-    "started_at": "2026-12-21T13:14:02.394650+00:00",
+    "started_at": "2026-12-21T19:58:05.176300+00:00",
     "telegram_ok": true,
     "posts_scanned": 20,
     "sources": [
@@ -1601,11 +1655,15 @@
         "files": 2
       }
     ],
-    "downloaded": [],
-    "reused": 7,
+    "downloaded": [
+      "data/tracks/2026-12-21__11 км. 850 м_ Ахун__55d3a7a6f4.gpx",
+      "data/tracks/2026-12-21__14 км. 950 м_ Ахун__31a81987d6.gpx",
+      "data/tracks/2026-12-21__19 км. 1100 м_ Ахун__3200c8494e.gpx"
+    ],
+    "reused": 4,
     "errors": [],
-    "finished_at": "2026-12-21T13:14:05.069168+00:00",
+    "finished_at": "2026-12-21T19:58:14.778456+00:00",
     "ok": true
   },
-  "last_success": "2026-12-21T13:14:05.069168+00:00"
+  "last_success": "2026-12-21T19:58:14.778456+00:00"
 }
