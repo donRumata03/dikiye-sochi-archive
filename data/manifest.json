@@ -1329,6 +1329,42 @@
   ],
   "tracks": [
     {
+      "fingerprint": "ea7befe648acbbc2f398ec4466c45b9cc995bb920ba278a556f6b523200bc35e",
+      "name": "9 км. 600 м+ Пикет.gpx",
+      "file": "data/tracks/2026-12-28__9 км. 600 м_ Пикет__ea7befe648.gpx",
+      "first_seen": "2026-12-28",
+      "downloaded_at": "2026-12-28T21:11:48.783376+00:00",
+      "size": 14358,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/9 км. 600 м+ Пикет.gpx",
+      "md5": "ef879f31e68740514a5fba9334eb4b42",
+      "sha256": "874028c713f6b3f6925bed5bc8ae911336df7a6353e76f8656bb2478fea2be00"
+    },
+    {
+      "fingerprint": "4ea3544d5f2653b541c52de0420209a3d3dfea77a6503fefffa9f97abd66ed7b",
+      "name": "23 км. 1350 м+ Пикет.gpx",
+      "file": "data/tracks/2026-12-28__23 км. 1350 м_ Пикет__4ea3544d5f.gpx",
+      "first_seen": "2026-12-28",
+      "downloaded_at": "2026-12-28T21:11:47.827282+00:00",
+      "size": 44515,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/23 км. 1350 м+ Пикет.gpx",
+      "md5": "0afe3d86ae6688cee1aed1dbea228ba0",
+      "sha256": "61e5e4ff5d2a6578ebbb202a089e6eb756cfee7f16287f2f2e75a4565c363245"
+    },
+    {
+      "fingerprint": "9d14db24e1b42c6ee7f0924780c541568d5cca95ecd187b8a28b81c732ecca02",
+      "name": "16 км. 1000 м+ Пикет.gpx",
+      "file": "data/tracks/2026-12-28__16 км. 1000 м_ Пикет__9d14db24e1.gpx",
+      "first_seen": "2026-12-28",
+      "downloaded_at": "2026-12-28T21:11:46.825100+00:00",
+      "size": 34323,
+      "source": "https://disk.yandex.ru/d/msmGZTv0QtuLhA",
+      "source_path": "/16 км. 1000 м+ Пикет.gpx",
+      "md5": "3661cdd0ee374772f14c510acca1466c",
+      "sha256": "1ba5373fcbcd60936aaa0258f3b9477c76b1f32fa54cd68471f04fbdfa437d95"
+    },
+    {
       "fingerprint": "3200c8494ed4e085540b7ba2e539d26ca0f1894cda01dadd18ce523f4cade06a",
       "name": "19 км. 1100 м+ Ахун.gpx",
       "file": "data/tracks/2026-12-21__19 км. 1100 м_ Ахун__3200c8494e.gpx",
@@ -1638,9 +1674,9 @@
       "sha256": "21cb8938116a81e24fa9bba410d69090b408197af98ac7395970577e56e9fd25"
     }
   ],
-  "last_checked": "2026-12-28T14:33:49.866883+00:00",
+  "last_checked": "2026-12-28T21:11:49.310534+00:00",
   "last_run": {
-    "started_at": "2026-12-28T14:33:47.219156+00:00",
+    "started_at": "2026-12-28T21:11:42.503937+00:00",
     "telegram_ok": true,
     "posts_scanned": 20,
     "sources": [
@@ -1655,11 +1691,15 @@
         "files": 2
       }
     ],
-    "downloaded": [],
-    "reused": 5,
+    "downloaded": [
+      "data/tracks/2026-12-28__16 км. 1000 м_ Пикет__9d14db24e1.gpx",
+      "data/tracks/2026-12-28__23 км. 1350 м_ Пикет__4ea3544d5f.gpx",
+      "data/tracks/2026-12-28__9 км. 600 м_ Пикет__ea7befe648.gpx"
+    ],
+    "reused": 2,
     "errors": [],
-    "finished_at": "2026-12-28T14:33:49.866883+00:00",
+    "finished_at": "2026-12-28T21:11:49.310534+00:00",
     "ok": true
   },
-  "last_success": "2026-12-28T14:33:49.866883+00:00"
+  "last_success": "2026-12-28T21:11:49.310534+00:00"
 }
